@@ -1,0 +1,503 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vishank Rathi - Web Developer Portfolio">
+    <title>Vishank Rathi | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Vishank<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <a href="#contact" class="nav-btn">Let's Talk</a>
+
+                <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content reveal">
+
+            <div class="availability">
+                <span class="status-dot"></span>
+                Available for opportunities
+            </div>
+
+            <p class="intro">HELLO, I'M</p>
+
+            <h1>Vishank <span>Rathi.</span></h1>
+
+            <h2 class="typing-heading">
+                I am a <span id="typing-text"></span><span class="cursor">|</span>
+            </h2>
+
+            <p class="hero-description">
+                I am passionate about building modern, responsive and
+                user-friendly web applications. I enjoy learning new
+                technologies, solving programming problems and creating
+                meaningful digital experiences.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="primary-btn">
+                    Explore My Work <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="#contact" class="secondary-btn">
+                    Contact Me
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/vishankrathi" target="_blank" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+                <a href="mailto:your-email@example.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- HERO RIGHT CARD -->
+        <div class="hero-image reveal">
+
+            <div class="image-glow"></div>
+
+            <div class="profile-card">
+
+                <div class="profile-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+
+                <h3>Developer</h3>
+
+                <p>Building the web, one line at a time.</p>
+
+                <div class="floating-tag tag-one">
+                    <i class="fab fa-react"></i> React.js
+                </div>
+
+                <div class="floating-tag tag-two">
+                    <i class="fab fa-node-js"></i> Node.js
+                </div>
+
+                <div class="floating-tag tag-three">
+                    <i class="fas fa-brain"></i> AI / ML
+                </div>
+
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-arrow-down"></i>
+        </a>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section about" id="about">
+
+        <div class="section-heading reveal">
+            <p>GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-box reveal">
+
+                <div class="about-symbol">
+                    <i class="fas fa-user-astronaut"></i>
+                </div>
+
+                <h3>Who Am I?</h3>
+
+                <p>
+                    I'm Vishank Rathi, an MCA graduate and aspiring
+                    software developer passionate about web development
+                    and technology.
+                </p>
+
+                <p>
+                    I enjoy developing responsive websites, exploring
+                    modern technologies and solving real-world problems
+                    through programming.
+                </p>
+
+            </div>
+
+
+            <div class="about-stats reveal">
+
+                <div class="stat-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>MCA</h3>
+                    <p>Graduate</p>
+                </div>
+
+                <div class="stat-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>MERN</h3>
+                    <p>Development</p>
+                </div>
+
+                <div class="stat-card">
+                    <i class="fas fa-code"></i>
+                    <h3>DSA</h3>
+                    <p>Problem Solving</p>
+                </div>
+
+                <div class="stat-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Learning</h3>
+                    <p>New Technologies</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills" id="skills">
+
+        <div class="section-heading reveal">
+            <p>MY TECHNICAL EXPERTISE</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card reveal">
+                <i class="fab fa-html5"></i>
+                <h3>HTML5</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS3</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fab fa-react"></i>
+                <h3>React.js</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fab fa-node-js"></i>
+                <h3>Node.js</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fas fa-database"></i>
+                <h3>MongoDB</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fab fa-java"></i>
+                <h3>Java</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fab fa-python"></i>
+                <h3>Python</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fas fa-code"></i>
+                <h3>C++</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fas fa-brain"></i>
+                <h3>Machine Learning</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fas fa-wand-magic-sparkles"></i>
+                <h3>Generative AI</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fab fa-github"></i>
+                <h3>Git & GitHub</h3>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects" id="projects">
+
+        <div class="section-heading reveal">
+            <p>WHAT I'VE BUILT</p>
+            <h2>My <span>Projects</span></h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card reveal">
+
+                <div class="project-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+
+                <span class="project-category">FULL STACK DEVELOPMENT</span>
+
+                <h3>E-Commerce Website</h3>
+
+                <p>
+                    A shopping application with authentication,
+                    product management, cart and checkout functionality.
+                </p>
+
+                <div class="project-tech">
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>MongoDB</span>
+                </div>
+
+                <a href="https://github.com/vishankrathi" target="_blank" class="project-link">
+                    View Project <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="project-card reveal">
+
+                <div class="project-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+
+                <span class="project-category">MACHINE LEARNING</span>
+
+                <h3>Breast Cancer Prediction</h3>
+
+                <p>
+                    A machine learning project that analyzes diagnostic
+                    data and predicts breast cancer classifications.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Scikit-learn</span>
+                    <span>Pandas</span>
+                </div>
+
+                <a href="https://github.com/vishankrathi" target="_blank" class="project-link">
+                    View Project <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="project-card reveal">
+
+                <div class="project-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+
+                <span class="project-category">WEB DEVELOPMENT</span>
+
+                <h3>Sydney Events</h3>
+
+                <p>
+                    An event discovery application that displays
+                    upcoming events with automated data updates.
+                </p>
+
+                <div class="project-tech">
+                    <span>React</span>
+                    <span>Express</span>
+                    <span>MongoDB</span>
+                </div>
+
+                <a href="https://github.com/vishankrathi" target="_blank" class="project-link">
+                    View Project <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="project-card reveal">
+
+                <div class="project-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+
+                <span class="project-category">MACHINE LEARNING</span>
+
+                <h3>Diabetes Prediction</h3>
+
+                <p>
+                    A predictive machine learning application using
+                    patient data to estimate diabetes risk.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>NumPy</span>
+                    <span>Scikit-learn</span>
+                </div>
+
+                <a href="https://github.com/vishankrathi" target="_blank" class="project-link">
+                    View Project <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- EDUCATION -->
+    <section class="section education" id="education">
+
+        <div class="section-heading reveal">
+            <p>MY ACADEMIC JOURNEY</p>
+            <h2>My <span>Education</span></h2>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-content">
+                    <span>2025</span>
+                    <h3>Master of Computer Applications</h3>
+                    <p>MCA Graduate</p>
+                </div>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-content">
+                    <span>Undergraduate</span>
+                    <h3>Bachelor of Computer Applications</h3>
+                    <p>BCA</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact" id="contact">
+
+        <div class="section-heading reveal">
+            <p>LET'S CONNECT</p>
+            <h2>Get In <span>Touch</span></h2>
+        </div>
+
+        <div class="contact-container reveal">
+
+            <div class="contact-info">
+
+                <h3>Let's build something great together!</h3>
+
+                <p>
+                    Have an opportunity or project in mind?
+                    Feel free to contact me.
+                </p>
+
+                <a href="mailto:your-email@example.com" class="contact-detail">
+                    <i class="fas fa-envelope"></i>
+                    <span>your-email@example.com</span>
+                </a>
+
+                <a href="https://github.com/vishankrathi" target="_blank" class="contact-detail">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub Profile</span>
+                </a>
+
+                <a href="https://www.linkedin.com/" target="_blank" class="contact-detail">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn Profile</span>
+                </a>
+
+            </div>
+
+
+            <form class="contact-form" id="contactForm">
+
+                <input type="text" id="name" placeholder="Your Name" required>
+
+                <input type="email" id="email" placeholder="Your Email" required>
+
+                <input type="text" id="subject" placeholder="Subject" required>
+
+                <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="primary-btn">
+                    Send Message <i class="fas fa-paper-plane"></i>
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="#home" class="logo">Vishank<span>.</span></a>
+
+        <p>Designed & Developed by Vishank Rathi</p>
+
+        <p class="copyright">
+            © 2026 All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
